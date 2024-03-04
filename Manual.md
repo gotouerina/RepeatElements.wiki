@@ -25,6 +25,14 @@
 `singularity exec Repeat.sif  RepeatMasker  -pa 50 -pa 50 -nolow -norna -no_is -gff -species rattus $fasta`
 
 ### 02.从头重复序列注释
+首先使用RepeatModeler做从头注释
+
+    singularity  exec Repeat.sif BuildDatabase -name $name $fasta
+    singularity  exec Repeat.sif RepeatModeler -pa 80 -database $name
+
+再使用EDTA做从头注释
+
+
 
 
 
