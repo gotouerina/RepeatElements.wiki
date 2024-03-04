@@ -34,6 +34,18 @@ Created by Kogoorimasaki on 2024.3.4
 
 再使用EDTA做从头注释
 
+    singularity exec Repeat.sif EDTA.pl  --overwrite 0  --genome GSmole.fasta -t 40  --species others --sensitive 0 --rmout  $fasta.out
+
+$fasta.out为RepeatMasker的输出结果，用于EDTA做参考。
+
+RepeatModerler和RepeatMasker对LINE和SINE的注释效果较好，EDTA对LTR、Helitron、TIR的注释效果较好。
+
+### 03. 重复序列库过滤（可选）
+
+### 04. 重复序列库合并
+
+### 05. 最终注释
+
 
 
 
